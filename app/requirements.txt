@@ -1,0 +1,7 @@
+# --- Web Framework ---
+flask==3.0.0             # The API framework
+flask-cors==4.0.0        # Handles Cross-Origin requests (frontend to backend)
+
+# --- Testing (For Jenkins "Unit Test" stage) ---
+pytest==7.4.4            # The testing framework
+pytest-cov==4.1.0        # Generates code coverage reports for SonarQube
